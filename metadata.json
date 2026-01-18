@@ -1,0 +1,5 @@
+{
+  "name": "URL Guard Pro",
+  "description": "A client-side URL analysis tool to detect potential phishing, typosquatting, and suspicious domains using customizable heuristics.",
+  "requestFramePermissions": []
+}
